@@ -1,0 +1,47 @@
+[
+  {
+    "arquivo": "src/calculos.mjs",
+    "identico": true,
+    "sha256": "6f1a235070cdb7a7b1067da6c4754be900e8cd4a5bd4288f77884e904e7476c9"
+  },
+  {
+    "arquivo": "src/Cenarios.jsx",
+    "identico": true,
+    "sha256": "f34420750ad3b257ea3526cdb27950afd52362c5243221c4bbb039fcc86e7675"
+  },
+  {
+    "arquivo": "src/regras.mjs",
+    "identico": true,
+    "sha256": "38d779ca95fc00444a6b71f8e3df1def2f2e48477aa7aa6bead5420fddfd9e16"
+  },
+  {
+    "arquivo": "public/data/painel.json",
+    "identico": true,
+    "sha256": "c5b9d0c329f8fdfc8b77f32a9ac14d91330c9ff99cfef705b3260261f86218a0"
+  },
+  {
+    "arquivo": "data/base_revisada.json",
+    "identico": true,
+    "sha256": "cd46cff257e8938383a728b84f56a3555cd8e8319fcd14ec3b30c0938ab74906"
+  },
+  {
+    "arquivo": "package.json",
+    "identico": true,
+    "sha256": "9ab13df38669ee8a553ed7f89637939d4ac698d62982e83dfd9920bbf4fbd996"
+  },
+  {
+    "arquivo": "package-lock.json",
+    "identico": true,
+    "sha256": "2fbe9c1b59b0b99a365bcddbd477b59b9da790b1533c8fe6541583c39ed9adbf"
+  },
+  {
+    "arquivo": "src/audiencia.mjs",
+    "identico": true,
+    "sha256": "a0e9297c0464f597bdb651fe42450cde259153f1bae163390c0512fdd78b743f"
+  },
+  {
+    "arquivo": "src/Privacidade.jsx",
+    "identico": true,
+    "sha256": "e86b3b5735ae4b09387f8bfb710aa2297f6f088a7912ceaeefc098c3d19341ac"
+  }
+]

@@ -1,0 +1,66 @@
+
+> inteligencia-tributaria@1.0.0 test
+> node --test tests/*.test.mjs
+
+✔ Rotas aceitam apenas módulos e subabas conhecidos (1.133552ms)
+✔ Origem externa não conserva caminho, query ou fragmento (0.260681ms)
+✔ Recusa, testes, DNT/GPC e domínio incorreto impedem a coleta (0.582164ms)
+✔ Payload só contém campos aprovados; sem valores, ID próprio ou URLs livres (0.914293ms)
+✔ Uma visualização por rota efetiva e navegação de retorno preservada (0.328263ms)
+✔ Interações são limitadas a uma a cada30 segundos por simulador (0.263616ms)
+✔ Acesso a simulador e business case registrados sem duplicar renderizações (0.262484ms)
+✔ Integração: serviço bloqueado e desativação da coleta não quebram o painel (13.537427ms)
+✔ Coleta automática sem preferência; recusas legadas preservadas (0.376556ms)
+✔ Antecipação calcula VP sem reduzir o principal (1.428595ms)
+✔ Prazo igual, taxa zero e custo (0.204747ms)
+✔ Recusa valores negativos e NaN (0.324277ms)
+✔ Reforma: zero e integralidade de créditos (0.441222ms)
+✔ Repasse integral neutraliza diferencial sem prazo; sem repasse afeta caixa (0.245559ms)
+✔ Transição e extremos (0.433ms)
+✔ Transição separa carga federal e estadual em 2027–2033 (0.256085ms)
+✔ Crédito excedente não vira recebimento de caixa automático (0.254222ms)
+✔ CAPEX não duplica suspensão e crédito alternativo (0.325218ms)
+✔ Fluxo parcelado preserva principal e desconta cada mês (0.924598ms)
+✔ Fixtures independentes de cenários são reproduzidas em JS (13.984949ms)
+✔ Apresentação: fronteira entre milhões e bilhões e sinais (21.049397ms)
+✔ Valores pequenos não desaparecem e zero não é ausência (0.604207ms)
+✔ Percentuais e pontos percentuais têm sinal e ausência explícitos (0.515835ms)
+✔ Comparação usa somente grupo compatível e observação anterior (0.274723ms)
+✔ Reconciliação ausente não recebe ajustes de outro período (0.262304ms)
+✔ Agregações de navegação preservam universos de DIP e DIRBI (0.360512ms)
+✔ Evento de aprofundamento é sanitizado, limitado e sem valores (2.228035ms)
+✔ Créditos: aumento recente e componentes conferidos da base (14.890449ms)
+✔ Créditos: redução histórica destaca contribuição à redução (0.360481ms)
+✔ Primeira data nunca usa saldo futuro e preserva composição (0.250276ms)
+✔ Tributo filtrado muda a ponte, preserva denominador do total (0.244828ms)
+✔ Delta zero não divide; sinais compensatórios permanecem (0.293961ms)
+✔ Contribuinte pode ultrapassar cem por cento sem causalidade (0.258999ms)
+✔ Precisão adaptativa evita zero enganoso com sinais pequenos (0.443085ms)
+✔ Intervalo manual anterior válido é preservado; primeira data é sem ponte (0.890547ms)
+✔ Financeiro: alíquotas e comparação restritas a grupos equivalentes (1.869687ms)
+✔ LAIR não positivo, despesa ausente e período ausente não geram alíquota (1.774655ms)
+✔ Insight financeiro deriva da seleção, sem declarar perda de incentivo (0.627993ms)
+✔ DIP: inteiro original, horizonte e participação preservados (0.813551ms)
+✔ Exportação completa mantém os dezesseis registros anteriores e suas fontes (0.942996ms)
+✔ CSV histórico não exporta data futura como comparação (0.575774ms)
+✔ Direção descreve movimento, sem codificar avaliação de desempenho (0.189334ms)
+✔ CAPEX: fixture de referência e unidades (1.231869ms)
+✔ CAPEX: zero prazo, taxa incidente e recuperação (0.258128ms)
+✔ CAPEX: custo e piora de prazo preservam resultado negativo (0.396305ms)
+✔ Contratos: repasse e compartilhamento com sinais consistentes (0.291438ms)
+✔ CBS: limites 0 e 100 não criam taxa inválida (0.689576ms)
+✔ Entrada vazia e inválida não viram zero (0.233301ms)
+✔ Classificação acompanha cada vínculo (0.19941ms)
+✔ LAIR zero/negativo não produz alíquota enganosa (0.157336ms)
+✔ Ponte mantém Outros e universo; cruzamento de zero (1.625521ms)
+✔ Alterar fixture atualiza final sem constantes JSX (0.2865ms)
+✔ CSV Excel pt-BR protege fórmulas textuais (0.337156ms)
+✔ Presets crédito preservam base, taxa e custo (0.257436ms)
+ℹ tests 54
+ℹ suites 0
+ℹ pass 54
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 189.135821

@@ -1,0 +1,26 @@
+[
+  {
+    "versao": "/tests/baseline/",
+    "ms": 283
+  },
+  {
+    "versao": "/tests/atual/",
+    "ms": 2047
+  },
+  {
+    "versao": "/tests/baseline/",
+    "ms": 1156
+  },
+  {
+    "versao": "/tests/atual/",
+    "ms": 1158
+  },
+  {
+    "versao": "/tests/baseline/",
+    "ms": 1128
+  },
+  {
+    "versao": "/tests/atual/",
+    "ms": 126
+  }
+]
