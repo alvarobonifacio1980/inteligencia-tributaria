@@ -34,7 +34,7 @@ Menu Sobre acrescentado como último item: resumo do projeto, tecnologias, © 20
 
 Linha de base recuperável: `a615259a18b0ab3dd08f0bd205c0a9bdd49ed277`; desenvolvimento isolado em `v2-1-1-refinamento`. A publicação estável foi preservada durante a validação.
 
-Antes: quatro indicadores, mensagens após gráficos e descrição tecnológica restritiva. Depois: cinco indicadores (DIP calculado e com explicação), três mensagens estratégicas antes dos gráficos, dois caminhos de aprofundamento, README atualizado e Sobre com independência e uso de IA. Mesmos dados financeiros, fórmulas, gráficos, fontes e simuladores. CSV executivo inclui alíquota, créditos e DIP com seus próprios períodos e unidades.
+Antes: quatro indicadores, mensagens após gráficos e descrição tecnológica restritiva. Depois: cinco indicadores (DIP calculado e com explicação), três mensagens estratégicas antes dos gráficos, dois caminhos de aprofundamento, README atualizado e Sobre com independência. Mesmos dados financeiros, fórmulas, gráficos, fontes e simuladores. CSV executivo inclui alíquota, créditos e DIP com seus próprios períodos e unidades.
 
 Testes e revisão documental registrados em TESTES_V2.md e METODOLOGIA.md. Rollback: reverter o merge da V2.1.1 por novo commit, ou construir a linha de base indicada, sem force push. Não republicar documentos de planejamento removidos. Limites de fontes, simulação econômica e navegadores da V2.1 permanecem. Sem contratação de serviços ou alteração de URL.
 
@@ -74,3 +74,7 @@ Implementação isolada em `v2-2-experiencia-decisao`. Linha de base recuperáve
 Capa com três cards, menu agrupado, fontes e transformações sob demanda, navegação contextual, seleção por tributo/programa/exercício, critérios de decisão e acesso ao business case correspondente. Gráficos/indicadores realocados, sem nova fonte ou motor. Analytics automático preservado, com evento sanitizado de aprofundamento; recusas e exclusões mantidas.
 
 55 testes (39 JS +16 Python) e build aprovados. Integridade binária dos cálculos, simuladores e bases registrada em INTEGRIDADE_V2_2.json. Evidências e aceite em TESTES_V2_2.md. Publicação condicionada ao gate visual e de integridade, com verificação pública registrada após o deploy. Data da base mantida em27/11/2026, distinta da release.
+
+### V2.2.0 publicada e verificada
+
+PR #5 integrado em `05deab6975f6facee1decd1131d6deaa74916f98`. CI pré-merge46172204346 e deploy46172275594 aprovados. HTTP200, asset e release2.2.0 conferidos, com base publicada idêntica à anterior. Navegador sem autenticação: três percursos, filtro, retorno, modal, simulador e viewport móvel aprovados. Evidências em HTTP_PUBLICO_V2_2.json e TESTES_V2_2.md. Sem gate crítico pendente ou regressão material observada; limites de testes e fontes permanecem explícitos. R$0,00 de infraestrutura/ferramentas adicionais. Escopo encerrado.

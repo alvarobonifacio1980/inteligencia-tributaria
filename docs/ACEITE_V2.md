@@ -38,3 +38,7 @@ Baseline recuperável: `a961724182664b0baef92c0eebea2a1432c8bf4c`, árvore `1b1b
 | 11: publicação | URL pública V1 | Publicado após gate: release a23e86b, run46047253655 aprovado; HTTP anônimo200 e navegador; mesma URL e rollback documentado em STATUS.md |
 
 Não foram repetidas etapas já aprovadas da V1. Limites de fonte são tratados como limites explícitos, não como números inventados ou novo escopo. O modelo é gerencial, sem apuração fiscal por documento, integração empresarial ou parecer de elegibilidade.
+
+## Evolução V2.2.0
+
+Registro acima preservado como histórico. A interface e navegação atuais, a matriz A01–A15, as capturas e o rollback estão em [TESTES_V2_2.md](TESTES_V2_2.md). Publicação confirmada em [HTTP_PUBLICO_V2_2.json](HTTP_PUBLICO_V2_2.json). Dados, regras e fórmulas anteriores foram preservados.

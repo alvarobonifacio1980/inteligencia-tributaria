@@ -1,0 +1,32 @@
+{
+  "verificado_em": "2026-11-28T17:49:41.853840+00:00",
+  "url": "https://alvarobonifacio1980.github.io/inteligencia-tributaria/",
+  "http": 200,
+  "autenticacao": false,
+  "release": "2.2.0",
+  "commit_release": "05deab6975f6facee1decd1131d6deaa74916f98",
+  "pr": 5,
+  "ci_pre_merge": 46172204346,
+  "deploy": 46172275594,
+  "asset": "./assets/index-XuB2qDZE.js",
+  "release_no_asset": true,
+  "base_publicada_identica": true,
+  "base_sha256": "c5b9d0c329f8fdfc8b77f32a9ac14d91330c9ff99cfef705b3260261f86218a0",
+  "browser": [
+    "capa",
+    "modal por teclado e Escape",
+    "créditos/ICMS",
+    "simulador principal73mi e BC01",
+    "2025 na reconciliação e retorno",
+    "DIP2028/Via Permanente no CAPEX híbrido",
+    "hash direto riscos",
+    "viewport390px sem overflow e menu Sobre"
+  ],
+  "analytics_qa_excluido": true,
+  "limites": [
+    "viewports não equivalem a aparelhos físicos",
+    "sem estudo com gestores",
+    "sem certificação integral WCAG",
+    "impressão física não executada"
+  ]
+}

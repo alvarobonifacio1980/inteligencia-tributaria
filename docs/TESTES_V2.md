@@ -73,5 +73,9 @@ HTTP sem cookies/Authorization em HTTP_PUBLICO_V2.json; HTML, JS, CSS e JSON com
 - CSV executivo baixado pelo navegador após seleção 9M2026. Formatação/segurança CSV coberta pelos testes existentes; exportação ampliada com alíquota, estoque e DIP.
 - Desktop1366 inspecionado; viewport1920: cinco colunas, sem overflow nos cards. Móvel390: cinco cards e três gráficos, largura útil375 e conteúdo375, sem rolagem horizontal. Impressão: estilo aplicado, navegação oculta, mensagens em coluna e conteúdo preservado; não equivale a teste físico de impressora.
 - Regressão funcional: prazo proposto de6 meses refletido no BC01 (principal50, prazo24→6, custo0,5 e taxa12%): benefício incremental em VP R$6,886 mi.
-- Sobre: textos de independência e IA presentes; avisos anteriores preservados. README e rótulos estratégicos revisados. Nenhum módulo ou simulador novo.
+- Sobre: textos de independência presentes; avisos anteriores preservados. README e rótulos estratégicos revisados. Nenhum módulo ou simulador novo.
 - Limites: validação em navegador Chromium remoto e viewport emulado; Safari/Firefox, dispositivo físico e impressão física não comprovados.
+
+## Evolução V2.2.0
+
+Registro acima preservado como histórico. A interface e navegação atuais, a matriz A01–A15, as capturas e o rollback estão em [TESTES_V2_2.md](TESTES_V2_2.md). Publicação confirmada em [HTTP_PUBLICO_V2_2.json](HTTP_PUBLICO_V2_2.json). Dados, regras e fórmulas anteriores foram preservados.
