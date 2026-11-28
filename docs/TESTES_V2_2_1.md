@@ -26,7 +26,7 @@ Todos derivados da base; as referências abaixo são evidências, não constante
 | Parcela pequena na ponte | Outros−0,007 R$mi; contribuição−0,004% exibida, sem falso−0,00% |
 | Alíquotas2024/2025/9M2025/9M2026 | 30,87%;27,76%;27,48%;33,10%; diferença recente+5,62p.p. |
 | DIP2027/2028/2029 | 2.299.407.714;2.849.161.485;2.560.955.015 reais; total7.709.524.214 reais |
-| DIP 2028 no CAPEX | Via Permanente1975,822012 R$mi; prazo alternativo manual9 meses preservado; BC03 mostra ganho1,733 R$mi nas demais premissas padrão |
+| DIP 2028 no CAPEX | Via Permanente1975,822012 R$mi; prazo alternativo manual 9 meses preservado; BC03 mostra ganho1,733 R$mi nas demais premissas padrão |
 | Cenário de crédito manual | Principal73 R$mi,24→12 meses, custo0,5 e taxa12%: ganho6,483 R$mi na ficha BC01 |
 
 ## Percursos executados
@@ -57,8 +57,8 @@ Selecionar explicitamente o card recebe aviso de que o intervalo foi ajustado ao
 | R11 | Aprovado com limites | Downloads efetivos de CSV contextual e síntese completa;16 registros padrão+header, valores, fontes, unidades e precisão conferidos. Estilos de impressão exercitados, seleções temporais e nomes da legenda presentes. Sem impressora física ou certificação de paginação em todos os drivers. |
 | R12 | Aprovado com limites |1366×768,1920×1080,768×1024,390×844 e320×844, sem overflow global persistente após reflow. Zoom nativo 200%, teclado/modal, foco, contraste e controles inspecionados. Viewport não equivale a aparelho físico; orientação física, estudo com gestores e certificação WCAG integral não executados. |
 | R13 | Aprovado | Bases, motores, regras, simuladores, dependências, analytics e privacidade idênticos à baseline; hashes em INTEGRIDADE_V2_2_1.json. Testes de audiência preservados, QA excluído por query desde a abertura. |
-| R14 | Aprovado local |54 testes JS+16 Python=70 aprovados; build e diff-check aprovados. Bundle/desempenho abaixo. CI registrado após integrar a branch. |
-| R15 | Gate de publicação | Publicar apenas após CI e gates anteriores; evidências de produção registradas após deploy. |
+| R14 | Aprovado |54 testes JS +16 Python =70 aprovados; build, diff-check e CI 46202258718 aprovados. Deploy 46202317829 aprovado. Bundle/desempenho abaixo. |
+| R15 | Aprovado | URL pública sem autenticação, release/assets e base idêntica conferidos; três percursos, simulador, primeira data, período indisponível, hash direto e viewport móvel verificados. Evidências em HTTP_PUBLICO_V2_2_1.json. |
 
 ## Comparação visual e desempenho
 
@@ -82,3 +82,13 @@ Prontidão medida no mesmo navegador/harness com builds estáticos e rotas exclu
 Rollback: reverter o merge desta release por novo commit (`git revert -m 1 <SHA-do-merge-V2.2.1>`), em branch/PR, aguardar CI/Pages e conferir assets/versão/URL. Baseline recuperável em `baseline-v2-2-0-20261128`. Não fazer force push nem sobrescrever alterações posteriores. Nenhum rollback necessário na versão em validação.
 
 R$ 0,00 de infraestrutura/ferramentas adicionais; nenhum serviço, conta, cartão, trial ou pacote pago. Fontes adicionais e limitações anteriores não foram reabertas. Não há dados internos, elegibilidade efetiva validada ou promessa de economia. Não iniciar outro escopo após encerrar esta release.
+
+## Publicação confirmada e encerramento
+
+V2.2.1 publicada pelo PR #7, merge `1b6eacdd351870dd320e63616c01619578f81347`. CI pré-merge `46202258718` e publicação `46202317829` aprovados. HTTP 200, asset `index-BdCY11wb.js`, release 2.2.1 e base pública idêntica à baseline confirmados. Relatório: [HTTP_PUBLICO_V2_2_1.json](HTTP_PUBLICO_V2_2_1.json).
+
+Navegador público: seleções independentes, datas na composição, primeira data sem ponte, contribuição de Outros−0,004%, principal manual 73mi e BC01, reconciliação 2025 e ausência 2024, DIP 2028/Via Permanente, CAPEX com prazo manual 9 meses e BC03. Hash direto de riscos e versão móvel 390px sem overflow; menu/Sobre funcionais. Query de exclusão antes do hash e SDK ausente na sessão de QA. Sem regressão material observada.
+
+Rollback concreto por novo commit: `git revert -m 1 1b6eacdd351870dd320e63616c01619578f81347`, seguido de PR, CI e conferência da URL/versão/assets. Baseline `bb91e02`, branch `baseline-v2-2-0-20261128`. Nunca reescrever histórico ou sobrescrever mudanças posteriores.
+
+R01–R15 atendidos com os limites de validação declarados. Infraestrutura e ferramentas adicionais: R$ 0,00. Escopo encerrado, sem funcionalidade adicional iniciada.

@@ -1,0 +1,33 @@
+{
+  "url": "https://alvarobonifacio1980.github.io/inteligencia-tributaria/",
+  "http": 200,
+  "autenticacao": false,
+  "release": "2.2.1",
+  "release_no_asset": true,
+  "asset": "./assets/index-BdCY11wb.js",
+  "commit": "1b6eacdd351870dd320e63616c01619578f81347",
+  "pr": 7,
+  "ci": 46202258718,
+  "deploy": 46202317829,
+  "base_identica": true,
+  "base_sha256": "c5b9d0c329f8fdfc8b77f32a9ac14d91330c9ff99cfef705b3260261f86218a0",
+  "verificado_em": "2026-11-28T23:37:13.462421+00:00",
+  "navegador": [
+    "release2.2.1",
+    "seletores independentes:388,0mi/27,76%/2,85bi",
+    "primeira data sem ponte/sem UF fictício",
+    "Outros−0,004%",
+    "créditos→principal73→BC01 ganho6,483mi",
+    "2025 na reconciliação;2024 com indisponibilidade",
+    "DIP2028→Via Permanente1975,822012mi→CAPEX prazo9→BC03 ganho1,733mi",
+    "hash direto riscos",
+    "viewport390px sem overflow, menu e Sobre"
+  ],
+  "exclusao_qa": true,
+  "sdk_umami_na_sessao_qa": false,
+  "limites": [
+    "viewports não equivalem a aparelhos físicos",
+    "sem estudo com gestores ou certificação WCAG integral",
+    "sem impressão física"
+  ]
+}
