@@ -1,0 +1,51 @@
+
+> inteligencia-tributaria@1.0.0 test
+> node --test tests/*.test.mjs
+
+✔ Rotas aceitam apenas módulos e subabas conhecidos (1.145323ms)
+✔ Origem externa não conserva caminho, query ou fragmento (0.246589ms)
+✔ Recusa, testes, DNT/GPC e domínio incorreto impedem a coleta (1.623688ms)
+✔ Payload só contém campos aprovados; sem valores, ID próprio ou URLs livres (0.940957ms)
+✔ Uma visualização por rota efetiva e navegação de retorno preservada (0.350083ms)
+✔ Interações são limitadas a uma a cada30 segundos por simulador (1.107206ms)
+✔ Acesso a simulador e business case registrados sem duplicar renderizações (0.394069ms)
+✔ Integração: serviço bloqueado e desativação da coleta não quebram o painel (12.789958ms)
+✔ Coleta automática sem preferência; recusas legadas preservadas (0.269854ms)
+✔ Antecipação calcula VP sem reduzir o principal (1.674594ms)
+✔ Prazo igual, taxa zero e custo (0.272938ms)
+✔ Recusa valores negativos e NaN (0.648109ms)
+✔ Reforma: zero e integralidade de créditos (0.877152ms)
+✔ Repasse integral neutraliza diferencial sem prazo; sem repasse afeta caixa (0.282132ms)
+✔ Transição e extremos (0.635881ms)
+✔ Transição separa carga federal e estadual em 2027–2033 (0.369854ms)
+✔ Crédito excedente não vira recebimento de caixa automático (0.267851ms)
+✔ CAPEX não duplica suspensão e crédito alternativo (0.671744ms)
+✔ Fluxo parcelado preserva principal e desconta cada mês (1.49128ms)
+✔ Fixtures independentes de cenários são reproduzidas em JS (24.10508ms)
+✔ Apresentação: fronteira entre milhões e bilhões e sinais (18.115102ms)
+✔ Valores pequenos não desaparecem e zero não é ausência (0.382162ms)
+✔ Percentuais e pontos percentuais têm sinal e ausência explícitos (0.252187ms)
+✔ Comparação usa somente grupo compatível e observação anterior (0.163514ms)
+✔ Reconciliação ausente não recebe ajustes de outro período (0.16701ms)
+✔ Agregações de navegação preservam universos de DIP e DIRBI (0.278747ms)
+✔ Evento de aprofundamento é sanitizado, limitado e sem valores (1.516098ms)
+✔ CAPEX: fixture de referência e unidades (3.494016ms)
+✔ CAPEX: zero prazo, taxa incidente e recuperação (0.302052ms)
+✔ CAPEX: custo e piora de prazo preservam resultado negativo (0.382191ms)
+✔ Contratos: repasse e compartilhamento com sinais consistentes (0.427509ms)
+✔ CBS: limites 0 e 100 não criam taxa inválida (2.963231ms)
+✔ Entrada vazia e inválida não viram zero (0.284615ms)
+✔ Classificação acompanha cada vínculo (0.321571ms)
+✔ LAIR zero/negativo não produz alíquota enganosa (0.172327ms)
+✔ Ponte mantém Outros e universo; cruzamento de zero (2.034232ms)
+✔ Alterar fixture atualiza final sem constantes JSX (3.807965ms)
+✔ CSV Excel pt-BR protege fórmulas textuais (0.903792ms)
+✔ Presets crédito preservam base, taxa e custo (0.386408ms)
+ℹ tests 39
+ℹ suites 0
+ℹ pass 39
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 234.761679

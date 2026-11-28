@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import{valorExecutivo,diferenca,periodoComparavel,periodoConciliavel}from'../src/experiencia.mjs';
+import{readFileSync}from'node:fs';
+const d=JSON.parse(readFileSync(new URL('../public/data/painel.json',import.meta.url)));
+test('Apresentação: fronteira entre milhões e bilhões e sinais',()=>{assert.equal(valorExecutivo(999),'R$ 999,0 mi');assert.equal(valorExecutivo(1000),'R$ 1,00 bi');assert.equal(valorExecutivo(-1000),'R$ -1,00 bi');assert.equal(valorExecutivo(5613.532),'R$ 5,61 bi')});
+test('Valores pequenos não desaparecem e zero não é ausência',()=>{assert.equal(valorExecutivo(.001),'R$ 1,00 mil');assert.equal(valorExecutivo(.000001),'R$ 1,00');assert.equal(valorExecutivo(1e-10),'R$ 0,00010');assert.equal(valorExecutivo(0),'R$ 0,0 mi');assert.equal(valorExecutivo(-0),'R$ 0,0 mi');for(const x of [null,undefined,NaN,Infinity])assert.equal(valorExecutivo(x),'Não disponível')});
+test('Percentuais e pontos percentuais têm sinal e ausência explícitos',()=>{assert.equal(diferenca(42.74),'+42,7%');assert.equal(diferenca(5.62,'p.p.',2),'+5,62 p.p.');assert.equal(diferenca(-1.2),'-1,2%');assert.equal(diferenca(null),'Sem comparação disponível')});
+test('Comparação usa somente grupo compatível e observação anterior',()=>{const f=d.financeiro.at(-1);assert.equal(periodoComparavel(d.financeiro,f).periodo,'9M2025');assert.equal(periodoComparavel(d.financeiro,d.financeiro[0]),null);const rows=[{periodo:'A',grupo:'Anual'},{periodo:'B',grupo:'Anual'},{periodo:'C',grupo:'Anual'}];assert.equal(periodoComparavel(rows,rows[2]).periodo,'B')});
+test('Reconciliação ausente não recebe ajustes de outro período',()=>{assert.equal(periodoConciliavel(d,'2024'),false);for(const p of ['2025','9M2025','9M2026'])assert.equal(periodoConciliavel(d,p),true)});
+test('Agregações de navegação preservam universos de DIP e DIRBI',()=>{for(const y of Object.keys(d.v2.totais_dip)){assert.equal(d.v2.dip.filter(x=>x.ano===Number(y)&&x.valor_reais!==null).reduce((s,x)=>s+x.valor_reais,0),d.v2.totais_dip[y])}const rows=d.complementos.dirbi.registros;const t=rows.reduce((s,x)=>s+x.valor,0);const by=[...new Set(rows.map(x=>x.programa))].reduce((s,p)=>s+rows.filter(x=>x.programa===p).reduce((a,x)=>a+x.valor,0),0);assert.ok(Math.abs(t-by)<1e-9)});
+
+test('Evento de aprofundamento é sanitizado, limitado e sem valores',async()=>{const{criarColetor}=await import('../src/audiencia.mjs');let now=0;const out=[];const c=criarColetor({send:(...x)=>out.push(x),clock:()=>now,route:()=> 'executiva'});c.evento('aprofundamento');c.evento('aprofundamento');assert.deepEqual(out,[['executiva','aprofundamento:executiva']]);now=1001;c.evento('aprofundamento');assert.equal(out.length,2)});

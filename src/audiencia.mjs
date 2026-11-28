@@ -12,7 +12,7 @@ export function permitido(env,config){
 export function payloadSeguro(config,env,rota,nome){
  return {website:config.websiteId,hostname:config.hostname,language:env.navigator.language,screen:`${env.screen.width}x${env.screen.height}`,url:config.basePath+'#'+rotaPublica('#'+rota),title:'Inteligência Tributária · '+rotaPublica('#'+rota),referrer:origemPublica(env.document.referrer),...(nome?{name:nome}:{})};
 }
-const acoes=new Set(['simulador_acesso','simulador_interacao','cenario_predefinido','business_case','metodologia','fonte','exportar_csv','imprimir','repositorio']);
+const acoes=new Set(['simulador_acesso','simulador_interacao','cenario_predefinido','business_case','metodologia','fonte','exportar_csv','imprimir','repositorio','aprofundamento']);
 export function criarColetor({send,clock=()=>Date.now(),route=()=>''}){
  let ultimaRota=null;const ultimos=new Map();
  return {pagina(){const r=rotaPublica('#'+route());if(r===ultimaRota)return;ultimaRota=r;send(r);if(r.startsWith('cenarios/')&&r!=='cenarios/projetos')this.evento('simulador_acesso');if(r==='cenarios/projetos')this.evento('business_case')},evento(acao){if(!acoes.has(acao))return;const r=rotaPublica('#'+route()),key=acao+':'+r,agora=clock(),intervalo=acao==='simulador_interacao'?30000:1000;if(ultimos.has(key)&&agora-ultimos.get(key)<intervalo)return;ultimos.set(key,agora);send(r,acao+':'+r)}};
@@ -42,7 +42,7 @@ export function iniciarAudiencia(){
  env.document.addEventListener('change',e=>{if(rotaPublica(env.location.hash).startsWith('cenarios/')&&e.target?.matches?.('input,select'))coletor?.evento('simulador_interacao')});
  env.document.addEventListener('click',e=>{
   const el=e.target?.closest?.('a,button,summary');if(!el)return;
-  const r=rotaPublica(env.location.hash);if(el.matches('.adaptation-link')){coletor?.evento('metodologia');return}
+  const r=rotaPublica(env.location.hash);if(el.matches('[data-aprofundamento]')){coletor?.evento('aprofundamento');return}if(el.matches('.adaptation-link')){coletor?.evento('metodologia');return}
   if(el.matches('summary')&&r==='cenarios/projetos'&&!el.parentElement.open){coletor?.evento('business_case');return}
   if(el.tagName==='A'){
    const href=el.getAttribute('href')||'';
