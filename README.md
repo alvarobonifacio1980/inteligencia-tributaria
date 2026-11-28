@@ -6,7 +6,7 @@ Acesso público: https://alvarobonifacio1980.github.io/inteligencia-tributaria/
 
 ## Produto
 
-Cinco módulos: visão executiva, diagnóstico, eficiência, reforma tributária e cenários/projetos. Fontes e metodologia transversais e menu Sobre com informações do projeto. Filtros temporais coerentes, composição de créditos, reconciliação de IRPJ/CSLL, simuladores de antecipação, parcelamento de ICMS, CAPEX/REIDI/REPORTO e sensibilidade ao consumo, fichas de business case, CSV e impressão da página selecionada.
+Cinco módulos: visão estratégica, diagnóstico, eficiência, reforma tributária e cenários/projetos. Fontes e metodologia transversais e menu Sobre com informações do projeto. Filtros temporais coerentes, composição de créditos, reconciliação de IRPJ/CSLL, simuladores de antecipação, parcelamento de ICMS, CAPEX/REIDI/REPORTO e sensibilidade ao consumo, fichas de business case, CSV e impressão da página selecionada.
 
 ## Execução
 
