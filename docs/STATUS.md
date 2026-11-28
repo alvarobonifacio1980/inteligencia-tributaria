@@ -66,3 +66,11 @@ Recepção no serviço comprovada pelo teste isolado (3 visualizações e9 event
 ## Ajuste de audiência — coleta automática
 
 Coleta passa a iniciar sem clique na ausência de preferência, por orientação do responsável. Recusas anteriores, DNT/GPC, exclusões e falha fechada de armazenamento preservados. Sobre e rodapé atualizados; avaliação de legítimo interesse e histórico identificados em AUDIENCIA.md.48 testes e build aprovados. Nenhum dado financeiro, fórmula ou serviço alterado.
+
+## V2.2.0 — experiência de decisão (28/11/2026)
+
+Implementação isolada em `v2-2-experiencia-decisao`. Linha de base recuperável: `2703ac8400032147b679989ced855d67aac83c9c`, branch `baseline-v2-1-2-20261128`. Produção preservada durante desenvolvimento.
+
+Capa com três cards, menu agrupado, fontes e transformações sob demanda, navegação contextual, seleção por tributo/programa/exercício, critérios de decisão e acesso ao business case correspondente. Gráficos/indicadores realocados, sem nova fonte ou motor. Analytics automático preservado, com evento sanitizado de aprofundamento; recusas e exclusões mantidas.
+
+55 testes (39 JS +16 Python) e build aprovados. Integridade binária dos cálculos, simuladores e bases registrada em INTEGRIDADE_V2_2.json. Evidências e aceite em TESTES_V2_2.md. Publicação condicionada ao gate visual e de integridade, com verificação pública registrada após o deploy. Data da base mantida em27/11/2026, distinta da release.

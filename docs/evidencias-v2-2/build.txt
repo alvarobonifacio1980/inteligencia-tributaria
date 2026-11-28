@@ -1,0 +1,13 @@
+
+> inteligencia-tributaria@1.0.0 build
+> vite build
+
+vite v7.2.2 building client environment for production...
+transforming...
+✓ 610 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.57 kB │ gzip:   0.38 kB
+dist/assets/index-DrXBw5U7.css   30.07 kB │ gzip:   6.69 kB
+dist/assets/index-XuB2qDZE.js   876.00 kB │ gzip: 289.52 kB
+✓ built in 3.54s

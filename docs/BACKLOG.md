@@ -35,3 +35,9 @@ Power BI, PowerPoint/conversores, SAP real, banco, login, ML, API de IA, benchma
 ## Refinamento V2.1.1
 
 Concluídos: hierarquia executiva, indicador DIP, links de decisão, linguagem estratégica, README, Sobre/IA e revisão documental. Evidências em TESTES_V2.md e METODOLOGIA.md. Escopo de refinamento encerrado após validação e publicação, sem expansão funcional.
+
+## Encerramento de interface V2.2.0
+
+Entregues: três frentes estratégicas; formatador mi/bi/mil; menus agrupados; conteúdo financeiro realocado; retorno contextual; reconciliação compatível ou aviso de ausência; DIP/ano/classe e DIRBI/programa/tributo; BC específico; responsividade e evidências. Nenhuma nova fonte ou funcionalidade analítica aberta neste ciclo.
+
+Mantêm-se as limitações de dados e as pendências de fontes anteriores. Não há detalhamento completo por UF, documentos internos, elegibilidade validada ou metas reais. Validação em viewport não equivale a aparelho físico; não houve estudo com gestores nem certificação integral WCAG. Próximas evoluções dependem de escopo próprio.

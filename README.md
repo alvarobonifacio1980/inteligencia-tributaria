@@ -1,4 +1,4 @@
-# Inteligência Tributária — V2.1.1
+# Inteligência Tributária — V2.2.0
 
 Planejamento estratégico e eficiência fiscal. Estudo independente aplicado a uma empresa ferroviária, sem vínculo institucional. Dados públicos e simulações identificadas; sem dados internos ou promessa de economia.
 
@@ -46,3 +46,15 @@ Coleta ampliada: hashes e conciliação em `data/conciliacao_expandida.json`; ba
 Se o portal DIRBI bloquear o runner, o workflow usa `--permitir-snapshot-dirbi`: mantém os registros de 2024 já revisados, emite aviso e registra reutilização/motivo com o hash e a data da coleta original. Não declara download novo. As fontes CVM continuam conciliadas; divergências contábeis ou arquivo DIRBI válido porém incoerente interrompem a execução. Execução direta sem essa opção permanece estrita.
 
 V2.1: DVA/DFC, compensações, riscos recentes, DIR/DIP, comparações recentes, subabas/hash, cenários CAPEX/contratos e business cases ligados aos cálculos. Ver [confronto requisito a requisito](docs/ACEITE_V2.md), [testes V2](docs/TESTES_V2.md). Sem novo módulo principal ou mudança de URL. A biblioteca anterior permanece testada; a interface da reforma privilegia regime pleno, com CAPEX independente.
+
+## Experiência de decisão V2.2.0
+
+Três frentes na visão estratégica: Capital de giro, Eficiência fiscal e Reforma/CAPEX. Cada card reúne materialidade, contexto, interpretação, fonte e aprofundamento. O filtro financeiro mantém períodos equivalentes; estoques e DIP têm datas próprias.
+
+- Receita, tributos sobre serviços e gráficos: Diagnóstico → Resultado, patrimônio e caixa ou Histórico e operações.
+- Composição dos créditos: Diagnóstico → Créditos, com seleção de tributo e subtotal RJ/SP explicitamente limitado.
+- DIP: exercício → classe → Simular prazo → CAPEX; DIRBI: programa → tributo.
+- Ações propostas e critérios: ao final das análises; BC01/BC02/BC03 conectados às premissas da sessão.
+- CSV e impressão: menu Ações. Cálculos, bases e data de verificação preservados. Estado mantido durante a navegação; recarga restaura os valores iniciais. Links diretos continuam funcionando.
+
+Evidências, matriz de aceite e rollback: [TESTES_V2_2.md](docs/TESTES_V2_2.md). Capturas em [evidencias-v2-2](docs/evidencias-v2-2). Infraestrutura adicional: R$ 0,00.

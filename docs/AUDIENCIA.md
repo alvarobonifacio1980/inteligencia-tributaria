@@ -92,3 +92,7 @@ V2.1.2 publicada via PR4, release `2fcad2742573fc1ea04fd13657f74ce200169aa4`, wo
 O SDK foi carregado nessa sessão pública ao permitir estatísticas; esse navegador não expôs a automação via webdriver. Logo, a visita de QA pós-publicação pode integrar as métricas reais além da visita isolada com prefixo de teste. Não considerar essas verificações como interesse orgânico. Para testes futuros, abrir com `?sem_estatisticas=1` antes do hash; webdriver é proteção complementar, não universal. Nenhum registro foi apagado.
 
 Recepção no serviço comprovada pelo teste isolado (3 visualizações e9 eventos). A inspeção pós-publicação comprovou interface/configuração e preferências; não foi feita nova leitura autenticada dos eventos dessa sessão pública. Não há identificação de pessoas ou recuperação de acessos anteriores à ativação. Estatísticas dependem de permissão e bloqueadores.
+
+### Compatibilidade V2.2.0
+
+Rotas anteriores preservadas. O evento `aprofundamento:<rota pública>` registra a ação dos três cards, com limitação de frequência e whitelist existentes. Nenhum valor, atributo livre ou identificador pessoal é enviado. Visualizações SPA continuam deduplicadas; todos os testes desta evolução usam `?sem_estatisticas=1`, sem expectativa de recepção no serviço real. As evidências do serviço anteriores permanecem válidas; não foram criadas contas ou serviços.
