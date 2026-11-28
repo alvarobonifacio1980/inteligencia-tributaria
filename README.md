@@ -1,4 +1,4 @@
-# Inteligência Tributária — V2.2.0
+# Inteligência Tributária — V2.2.1
 
 Planejamento estratégico e eficiência fiscal. Estudo independente aplicado a uma empresa ferroviária, sem vínculo institucional. Dados públicos e simulações identificadas; sem dados internos ou promessa de economia.
 
@@ -58,3 +58,11 @@ Três frentes na visão estratégica: Capital de giro, Eficiência fiscal e Refo
 - CSV e impressão: menu Ações. Cálculos, bases e data de verificação preservados. Estado mantido durante a navegação; recarga restaura os valores iniciais. Links diretos continuam funcionando.
 
 Evidências, matriz de aceite e rollback: [TESTES_V2_2.md](docs/TESTES_V2_2.md). Capturas em [evidencias-v2-2](docs/evidencias-v2-2). Infraestrutura adicional: R$ 0,00.
+
+## Refinamento V2.2.1
+
+A capa mantém três frentes com contextos independentes: data patrimonial, período financeiro e horizonte/exercício do DIP. Minigráficos e leituras derivam da seleção. Composição e ponte de créditos compartilham o saldo final, com legenda quantitativa, circulante/não circulante, filtro destacado e retorno ao total. A primeira posição permite composição sem comparação futura. O quadro UF respeita exclusivamente as datas documentadas.
+
+Imprimir síntese permanece na capa; CSV contextual fica nas análises. A exportação antes disponível na capa foi preservada em Diagnóstico → Resultado, patrimônio e caixa → Exportar síntese completa, com escopos temporais explícitos.
+
+70 testes aprovados, bases/motores/privacidade preservados, nenhuma dependência ou serviço novo. Evidências, critérios, limites e rollback em [TESTES_V2_2_1.md](docs/TESTES_V2_2_1.md).

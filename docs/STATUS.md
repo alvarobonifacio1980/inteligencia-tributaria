@@ -78,3 +78,11 @@ Capa com três cards, menu agrupado, fontes e transformações sob demanda, nave
 ### V2.2.0 publicada e verificada
 
 PR #5 integrado em `05deab6975f6facee1decd1131d6deaa74916f98`. CI pré-merge46172204346 e deploy46172275594 aprovados. HTTP200, asset e release2.2.0 conferidos, com base publicada idêntica à anterior. Navegador sem autenticação: três percursos, filtro, retorno, modal, simulador e viewport móvel aprovados. Evidências em HTTP_PUBLICO_V2_2.json e TESTES_V2_2.md. Sem gate crítico pendente ou regressão material observada; limites de testes e fontes permanecem explícitos. R$0,00 de infraestrutura/ferramentas adicionais. Escopo encerrado.
+
+## V2.2.1 — refinamento temporal e visual
+
+Linha de base `bb91e020634e70c174fece1aab5854f3aec1d9f3`, preservada na branch `baseline-v2-2-0-20261128`. Implementação em `v2-2-1-refinamento`; produção V2.2.0 preservada durante desenvolvimento.
+
+Três seletores independentes, minigráficos e insights específicos; composição e cascata de créditos sincronizadas, primeira data sem ponte, contribuições com precisão adaptativa e UF limitado às datas disponíveis. Sem menu Ações: impressão discreta e exportações contextuais, incluindo síntese completa realocada. Business cases correspondentes ao cenário ao abrir a subaba.
+
+70 testes (54 JS + 16 Python) e build aprovados. Integridade em INTEGRIDADE_V2_2_1.json; matriz R01–R15 e evidências em TESTES_V2_2_1.md. Data da base e normas preservada em27/11/2026; release separada,28/11/2026. CI e publicação registrados após o merge.
