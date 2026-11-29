@@ -47,3 +47,5 @@ Mantêm-se as limitações de dados e as pendências de fontes anteriores. Não 
 Entregues na versão em validação: seletores próprios, minigráficos, leituras dinâmicas, composição integrada, filtro perceptível, precisão de contribuições pequenas, limites temporais de UF, exportação completa realocada e ficha de decisão correspondente ao simulador. Atalhos permanecem compactos, sem números adicionais por não haver ganho claro que compense a densidade. Nenhuma nova fonte, módulo ou motor.
 
 Permanecem as limitações de fontes e dados anteriormente documentadas. Verificações em viewports não equivalem a aparelhos físicos, estudo com gestores ou certificação integral de acessibilidade. Encerrar esta versão após os gates e a publicação; não iniciar outro escopo automaticamente.
+
+V2.2.1 publicada e conferida (PR #7, merge1b6eacd, deploy46202317829). Critérios encerrados; permanecem apenas as limitações previamente declaradas, sem abertura de novas funcionalidades.

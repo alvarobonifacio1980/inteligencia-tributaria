@@ -86,3 +86,7 @@ Linha de base `bb91e020634e70c174fece1aab5854f3aec1d9f3`, preservada na branch `
 Três seletores independentes, minigráficos e insights específicos; composição e cascata de créditos sincronizadas, primeira data sem ponte, contribuições com precisão adaptativa e UF limitado às datas disponíveis. Sem menu Ações: impressão discreta e exportações contextuais, incluindo síntese completa realocada. Business cases correspondentes ao cenário ao abrir a subaba.
 
 70 testes (54 JS + 16 Python) e build aprovados. Integridade em INTEGRIDADE_V2_2_1.json; matriz R01–R15 e evidências em TESTES_V2_2_1.md. Data da base e normas preservada em27/11/2026; release separada,28/11/2026. CI e publicação registrados após o merge.
+
+### V2.2.1 publicada e validada
+
+PR #7, merge `1b6eacdd351870dd320e63616c01619578f81347`. CI46202258718 e deploy46202317829 aprovados. HTTP200, release2.2.1, asset e dados conferidos; base pública idêntica à baseline. Três percursos, simuladores, contexto e viewport móvel validados em navegador sem autenticação, com exclusão de audiência de QA. R01–R15 em TESTES_V2_2_1.md, evidências HTTP em HTTP_PUBLICO_V2_2_1.json. Sem gate crítico pendente; limitações de fontes e testes permanecem explícitas. Custo adicional R$0,00. Escopo encerrado.
